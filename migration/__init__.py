@@ -1,2 +1,2 @@
-# CashFlowAssistant — Migration Scripts
+# BudgetAnalyser — Migration Scripts
 # Import historical Excel transactions into structured DB

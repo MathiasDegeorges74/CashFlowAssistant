@@ -1,7 +1,23 @@
 {
     "python.testing.pytestArgs": [
-        "tests"
-    ],
-    "python.testing.unittestEnabled": false,
-    "python.testing.pytestEnabled": true
-}
+        {
+            "python.testing.pytestArgs": [
+                "tests"
+            ],
+            "python.testing.unittestEnabled": false,
+            "python.testing.pytestEnabled": true,
+
+            "terminal.integrated.defaultProfile.windows": "PowerShell Core",
+            "terminal.integrated.profiles.windows": {
+                "PowerShell Core": {
+                    "path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe"
+                },
+                "Git Bash": {
+                    "path": "C:\\Program Files\\Git\\bin\\bash.exe",
+                    "args": ["--login", "-i"]
+                },
+                "PowerShell": {
+                    "source": "PowerShell"
+                }
+            }
+        }

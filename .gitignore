@@ -35,3 +35,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Privacy: all personal/financial data lives outside the repo
+# in %LOCALAPPDATA%/BudgetAnalyser (see core/config.py).
+# data/ and legacy/ remain gitignored as safety nets.
+legacy/
+data/

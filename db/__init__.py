@@ -1,2 +1,2 @@
-# CashFlowAssistant — Database Layer
+# BudgetAnalyser — Database Layer
 # SQLite models, migrations, data access

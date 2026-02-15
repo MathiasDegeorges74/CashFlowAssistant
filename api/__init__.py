@@ -1,2 +1,2 @@
-# CashFlowAssistant — API Bindings
+# BudgetAnalyser — API Bindings
 # Flask HTTP endpoints connecting core logic to UI

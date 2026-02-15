@@ -1,4 +1,4 @@
-# CashFlowAssistant — Tests
+# BudgetAnalyser — Tests
 # Placeholder for unit and integration tests
 
 

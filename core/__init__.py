@@ -1,2 +1,2 @@
-# CashFlowAssistant — Core Logic
+# BudgetAnalyser — Core Logic
 # Categorization engine, rules, recurrence detection, anomaly detection, aggregation
